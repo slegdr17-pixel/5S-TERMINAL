@@ -1,90 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05090d">
-<meta name="description" content="5S Terminal — a connected financial markets interface.">
-<title>5S Terminal — Global Financial Infrastructure</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a0b">
+<meta name="description" content="5S is building a connected global financial infrastructure network across markets, liquidity, institutions, intelligence and digital assets.">
+<title>5S — Connected Financial Infrastructure</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="ambient"></div>
-<div class="app-shell">
-<aside class="sidebar" id="sidebar">
-  <a class="brand" href="#overview"><span class="brand-symbol">5</span><span><b>5S</b><small>GLOBAL FINANCIAL<br>INFRASTRUCTURE</small></span></a>
-  <div class="side-label">WORKSPACE</div>
-  <nav class="side-nav">
-    <button class="side-link active" data-view="terminal"><span class="nav-icon">⌗</span><span><b>Terminal</b><small>Live markets</small></span></button>
-    <button class="side-link" data-view="quant"><span class="nav-icon">⌁</span><span><b>Quant Engine</b><small>Strategies & AI</small></span></button>
-    <button class="side-link" data-view="liquidity"><span class="nav-icon">◈</span><span><b>Liquidity</b><small>Market depth</small></span></button>
-    <button class="side-link" data-view="institutional"><span class="nav-icon">⬡</span><span><b>Institutional</b><small>OTC & custody</small></span></button>
-    <button class="side-link" data-view="intelligence"><span class="nav-icon">✳</span><span><b>AI Intelligence</b><small>Research & signals</small></span></button>
-    <button class="side-link" data-view="developer"><span class="nav-icon">⌘</span><span><b>Developer</b><small>Build & integrate</small></span></button>
-  </nav>
-  <div class="sidebar-bottom">
-    <div class="side-label">SYSTEM STATUS</div><div class="status-line"><i></i> Demo environment online</div>
-    <div class="world-grid"><span>GLOBAL NETWORK</span><div class="world-dots">•　·　•　 ·　•<br>　·　•　·　•　·</div></div>
-    <small class="version">5S TERMINAL / PREVIEW 0.1</small>
-  </div>
-</aside>
-<main class="main">
-<header class="topbar">
-  <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
-  <nav class="top-links"><button class="top-link active" data-view="terminal">Markets⌄</button><button class="top-link" data-view="liquidity">Assets⌄</button><button class="top-link" data-view="quant">Analytics⌄</button><button class="top-link" data-view="institutional">Institutions⌄</button><button class="top-link" data-view="developer">Help⌄</button></nav>
-  <div class="top-actions"><label class="search"><span>⌕</span><input id="instrumentSearch" placeholder="Search instruments..." autocomplete="off"></label><button class="icon-button" aria-label="Notifications">♧</button><button class="profile">5S <span>⌄</span></button></div>
+<div class="noise"></div><div class="cursor-glow"></div>
+<header class="nav" id="top">
+ <a class="wordmark" href="#top" aria-label="5S home"><span class="mark">5S</span><span class="wordmark-sub">GLOBAL<br>INFRASTRUCTURE</span></a>
+ <nav class="nav-links"><a href="#thesis">Our thesis</a><a href="#network">The network</a><a href="#architecture">Technology</a><a href="#roadmap">Roadmap</a></nav>
+ <a class="nav-cta" href="#contact">Connect with 5S <span>↗</span></a>
+ <button class="menu-toggle" aria-label="Open navigation">☰</button>
 </header>
-<section class="hero-banner" id="overview">
-  <div class="city-glow"></div><div class="hero-brand"><div class="hero-mark">5S</div><div>5S MARKET</div><small>GLOBAL FINANCIAL<br>INFRASTRUCTURE</small></div>
-  <div class="hero-center"><div class="hero-wordmark">5S</div><div class="hero-tagline">TRADE <i>·</i> ANALYSE <i>·</i> EXECUTE <i>·</i> INNOVATE</div></div>
-  <div class="hero-caption">CONNECTED MARKETS / ONE NETWORK</div>
+<main>
+<section class="hero">
+ <div class="hero-grid"></div><div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div><div class="hero-orbit orbit-c"></div>
+ <div class="hero-copy reveal">
+  <div class="eyebrow"><i></i> BUILDING THE NEXT FINANCIAL NETWORK <span>EST. IN DEVELOPMENT</span></div>
+  <h1>One network.<br><em>Connected</em> markets.</h1>
+  <p class="hero-lede">5S is building the infrastructure layer for a more connected global financial system — bringing markets, liquidity, institutions, intelligence and digital assets into one network.</p>
+  <div class="hero-actions"><a class="button-primary" href="#thesis">Discover 5S <span>↘</span></a><a class="button-quiet" href="#network">Explore the network <span>↗</span></a></div>
+ </div>
+ <div class="hero-visual" aria-label="Abstract visualization of connected financial infrastructure">
+  <div class="visual-top"><span>5S / NETWORK MAP</span><span class="live-indicator"><i></i> SYSTEM DESIGN 01</span></div>
+  <svg class="network-svg" viewBox="0 0 680 540" role="img" aria-label="Eight connected financial infrastructure domains around a shared core">
+   <defs><radialGradient id="coreGlow"><stop stop-color="#d8f4e9" stop-opacity=".95"/><stop offset=".22" stop-color="#7bb99d" stop-opacity=".65"/><stop offset="1" stop-color="#5a9d7b" stop-opacity="0"/></radialGradient><linearGradient id="wire"><stop stop-color="#92b7a4" stop-opacity=".05"/><stop offset=".5" stop-color="#a8d9bd" stop-opacity=".7"/><stop offset="1" stop-color="#92b7a4" stop-opacity=".05"/></linearGradient></defs>
+   <g class="orbit-lines"><ellipse cx="340" cy="270" rx="264" ry="112"/><ellipse cx="340" cy="270" rx="202" ry="202" transform="rotate(34 340 270)"/><ellipse cx="340" cy="270" rx="202" ry="202" transform="rotate(-34 340 270)"/><path d="M75 270H605M340 35V505"/></g>
+   <g class="network-wires"><path d="M340 270L340 70M340 270L535 145M340 270L575 345M340 270L455 465M340 270L220 465M340 270L95 345M340 270L145 145M340 270L340 70" /><path d="M145 145L535 145L575 345L455 465L220 465L95 345Z"/></g>
+   <g class="nodes"><g transform="translate(340 70)"><circle r="22"/><text y="4">01</text><text class="node-name" y="-34">MARKETS</text></g><g transform="translate(535 145)"><circle r="22"/><text y="4">02</text><text class="node-name" x="35" y="4">QUANT</text></g><g transform="translate(575 345)"><circle r="22"/><text y="4">03</text><text class="node-name" x="34" y="4">LIQUIDITY</text></g><g transform="translate(455 465)"><circle r="22"/><text y="4">04</text><text class="node-name" y="43">INSTITUTIONAL</text></g><g transform="translate(220 465)"><circle r="22"/><text y="4">05</text><text class="node-name" y="43">INTELLIGENCE</text></g><g transform="translate(95 345)"><circle r="22"/><text y="4">06</text><text class="node-name" x="-36" y="4" text-anchor="end">RWA / DIGITAL</text></g><g transform="translate(145 145)"><circle r="22"/><text y="4">07</text><text class="node-name" x="-32" y="4" text-anchor="end">DEVELOPER</text></g><g transform="translate(340 70) scale(.001)"><circle r="0"/></g></g>
+   <g class="core"><circle cx="340" cy="270" r="91" fill="url(#coreGlow)"/><circle cx="340" cy="270" r="53"/><circle cx="340" cy="270" r="43"/><text x="340" y="267" text-anchor="middle">5S</text><text x="340" y="289" text-anchor="middle" class="core-caption">SHARED CORE</text></g>
+   <g class="satellite"><circle cx="340" cy="70" r="4"/><circle cx="535" cy="145" r="4"/><circle cx="575" cy="345" r="4"/><circle cx="455" cy="465" r="4"/><circle cx="220" cy="465" r="4"/><circle cx="95" cy="345" r="4"/><circle cx="145" cy="145" r="4"/></g>
+  </svg>
+  <div class="visual-bottom"><span>SHARED DATA · CONNECTIVITY · INTELLIGENCE</span><span>FIG. 01 — 5S NETWORK MODEL</span></div>
+ </div>
+ <div class="hero-index"><span>01 / 04</span><span>SCROLL TO EXPLORE</span><span>GLOBAL BY DESIGN</span></div>
 </section>
-<section class="ticker-strip">
-  <div class="ticker-item"><span class="coin btc">₿</span><div><small>BTC / USD</small><b>94,280.50</b><em class="down">▼ 0.31%</em></div></div>
-  <div class="ticker-item"><span class="coin eth">◆</span><div><small>ETH / USD</small><b>3,426.20</b><em class="up">▲ 0.72%</em></div></div>
-  <div class="ticker-item"><span class="coin sol">≋</span><div><small>SOL / USD</small><b>184.75</b><em class="up">▲ 1.18%</em></div></div>
-  <div class="ticker-item"><span class="coin sp">🇺🇸</span><div><small>S&P 500</small><b>6,842.15</b><em class="up">▲ 0.42%</em></div></div>
-  <div class="ticker-item"><span class="coin nq">N</span><div><small>NASDAQ 100</small><b>25,482.60</b><em class="up">▲ 0.84%</em></div></div>
-  <div class="ticker-item"><span class="coin gold">◆</span><div><small>GOLD</small><b>4,218.30</b><em class="up">▲ 0.18%</em></div></div>
+<section class="ticker" aria-label="5S focus areas"><div class="ticker-track"><span>MARKET INFRASTRUCTURE</span><b>✳</b><span>DIGITAL ASSETS</span><b>✳</b><span>INSTITUTIONAL SYSTEMS</span><b>✳</b><span>FINANCIAL INTELLIGENCE</span><b>✳</b><span>LIQUIDITY NETWORKS</span><b>✳</b><span>MARKET INFRASTRUCTURE</span><b>✳</b><span>DIGITAL ASSETS</span><b>✳</b><span>INSTITUTIONAL SYSTEMS</span><b>✳</b></div></section>
+<section class="section thesis" id="thesis">
+ <div class="section-kicker reveal"><span>01 — THE THESIS</span><span>THE SYSTEM IS FRAGMENTED</span></div>
+ <div class="thesis-layout">
+  <h2 class="reveal">Finance evolved in silos.<br><em>The next era connects them.</em></h2>
+  <div class="thesis-copy reveal"><p>Global finance runs across disconnected venues, asset classes, liquidity providers, data environments and institutional systems. The result is complexity between systems that increasingly need to work together.</p><p>5S is being built around a different premise: financial infrastructure should be connected by design — interoperable, intelligent and accessible through a shared technology foundation.</p><a class="text-link" href="#architecture">Explore our architecture <span>↗</span></a></div>
+ </div>
+ <div class="fragment-visual reveal"><div class="fragment-label">TODAY / DISCONNECTED ENVIRONMENTS</div><div class="fragment-cells"><span>TRADITIONAL<br>MARKETS</span><span>DIGITAL<br>ASSETS</span><span>LIQUIDITY<br>VENUES</span><span>INSTITUTIONAL<br>STACKS</span><span>DATA<br>PROVIDERS</span><span>AI &<br>ANALYTICS</span></div><div class="fragment-arrow">↓ <small>THE 5S THESIS</small></div><div class="connected-bar"><span class="connected-symbol">5S</span><span>ONE CONNECTED FINANCIAL INFRASTRUCTURE NETWORK</span><i>↗</i></div></div>
 </section>
-<div class="demo-note"><span>SIMULATED PREVIEW DATA</span> Quotes, order book, depth and analytics below are illustrative interface data — not live prices or trading signals.</div>
-<section class="workspace">
-  <section class="panel chart-panel">
-    <div class="panel-head chart-head"><div class="instrument"><span class="instrument-icon">N</span><div><b id="instrumentName">NASDAQ 100 · NQ</b><small>INDEX FUTURES / DEMO FEED</small></div><button class="chevron" id="symbolMenu">⌄</button></div><div class="chart-tools"><div class="timeframes"><button>1m</button><button>5m</button><button>15m</button><button class="selected">1h</button><button>4h</button><button>1D</button><button>1W</button></div><button class="tool-button" title="Indicators">⌁</button><button class="tool-button" title="Chart settings">⚙</button></div></div>
-    <div class="price-line"><strong id="mainPrice">25,482.60</strong><span class="up">▲ +213.40 (+0.84%)</span><span class="market-state">● DEMO MARKET</span></div>
-    <div class="chart-wrap"><div class="chart-ylabels"><span>25,700</span><span>25,500</span><span>25,300</span><span>25,100</span><span>24,900</span></div><svg id="priceChart" viewBox="0 0 900 330" preserveAspectRatio="none" role="img" aria-label="Illustrative price chart"><defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#00d7e9" stop-opacity=".18"/><stop offset="100%" stop-color="#00d7e9" stop-opacity="0"/></linearGradient></defs><g class="grid-lines"><path d="M0 40H900 M0 100H900 M0 160H900 M0 220H900 M0 280H900"/></g><path id="areaPath" class="area-path"></path><path id="emaPath" class="ema-path"></path><path id="linePath" class="price-path"></path><g id="candleGroup"></g><line x1="0" y1="114" x2="900" y2="114" class="current-line"/><rect x="825" y="99" width="75" height="29" rx="4" class="price-tag"/><text x="862" y="118" text-anchor="middle" class="price-tag-text">25,482</text></svg><div class="chart-xlabels"><span>09:00</span><span>12:00</span><span>15:00</span><span>18:00</span><span>21:00</span></div></div>
-    <div class="chart-footer"><span>◉ 5S MARKET DATA LAYER</span><span>Illustrative chart · no execution connection</span></div>
-  </section>
-  <section class="panel order-panel">
-    <div class="panel-head"><b>Order Book</b><span class="live-pill">SIMULATED</span></div><div class="book-columns"><span>Bid Size</span><span>Bid</span><span>Ask</span><span>Ask Size</span></div>
-    <div class="book-rows" id="bookRows"></div><div class="spread"><span>Spread</span><b>0.50</b><span>0.002%</span></div>
-    <div class="book-foot">DEPTH SNAPSHOT / DEMO ONLY</div>
-  </section>
-  <section class="panel depth-panel">
-    <div class="panel-head"><b>Market Depth</b><span class="mini-dots">•••</span></div><div class="depth-chart"><svg viewBox="0 0 300 230" preserveAspectRatio="none"><defs><linearGradient id="bidFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00d9e8" stop-opacity=".45"/><stop offset="1" stop-color="#00d9e8" stop-opacity=".02"/></linearGradient><linearGradient id="askFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef536b" stop-opacity=".42"/><stop offset="1" stop-color="#ef536b" stop-opacity=".02"/></linearGradient></defs><path d="M8 20 L25 43 L43 62 L60 84 L79 108 L98 134 L116 162 L137 191 L150 215 L150 220 L8 220Z" fill="url(#bidFill)"/><path d="M150 215 L168 190 L188 163 L208 132 L226 104 L245 78 L265 48 L290 20 L290 220 L150 220Z" fill="url(#askFill)"/><path d="M8 20 L25 43 L43 62 L60 84 L79 108 L98 134 L116 162 L137 191 L150 215" class="bid-line"/><path d="M150 215 L168 190 L188 163 L208 132 L226 104 L245 78 L265 48 L290 20" class="ask-line"/><path d="M150 8V220" class="depth-mid"/></svg><div class="depth-labels"><span>25,480</span><span>25,482.60</span><span>25,485</span></div></div><div class="depth-legend"><span><i class="bid-dot"></i>BIDS</span><span><i class="ask-dot"></i>ASKS</span></div>
-  </section>
-  <section class="panel analytics-panel">
-    <div class="panel-head"><b>Quant Analytics</b><div class="tabs"><button class="active">Performance</button><button>Risk</button><button>Correlation</button></div></div>
-    <svg class="mini-chart" viewBox="0 0 500 115" preserveAspectRatio="none"><defs><linearGradient id="miniFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00d9e8" stop-opacity=".32"/><stop offset="1" stop-color="#00d9e8" stop-opacity="0"/></linearGradient></defs><path d="M0 100 L25 88 L48 91 L70 73 L92 80 L116 65 L140 73 L163 53 L186 62 L209 47 L233 58 L257 39 L281 49 L305 31 L330 44 L354 25 L379 35 L404 19 L430 29 L455 12 L480 20 L500 5 L500 115 L0 115Z" fill="url(#miniFill)"/><path d="M0 100 L25 88 L48 91 L70 73 L92 80 L116 65 L140 73 L163 53 L186 62 L209 47 L233 58 L257 39 L281 49 L305 31 L330 44 L354 25 L379 35 L404 19 L430 29 L455 12 L480 20 L500 5" class="mini-line"/></svg>
-    <div class="metric-row"><div><b>58.4%</b><span>Win Rate</span></div><div><b>1.62</b><span>Profit Factor</span></div><div><b>-8.2%</b><span>Max Drawdown</span></div></div><div class="analytics-disclaimer">Illustrative metrics only · no user account connected</div>
-  </section>
-  <section class="panel ai-panel">
-    <div class="panel-head"><b>5S AI Intelligence</b><span class="ai-status">CONCEPT PREVIEW</span></div><div class="ai-content"><div class="ai-orb"><div class="orb-core">✳</div></div><div class="ai-copy"><p>Explore macro context and cross-market relationships with the 5S intelligence layer.</p><form id="aiForm"><input id="aiInput" placeholder="Ask 5S AI..." aria-label="Ask 5S AI"><button aria-label="Send question">➜</button></form><small id="aiResponse">AI assistant connection not enabled in this preview.</small></div></div>
-  </section>
-  <section class="panel global-panel">
-    <div class="panel-head"><b>Global Markets</b><div class="tabs market-tabs"><button class="active">Indices</button><button>Futures</button><button>Crypto</button><button>Forex</button><button>Commodities</button></div></div>
-    <div class="market-list" id="marketList"><div><span>🇺🇸　S&P 500</span><b>6,842.15</b><em class="up">▲ +0.42%</em></div><div><span>🇺🇸　NASDAQ 100</span><b>25,482.60</b><em class="up">▲ +0.84%</em></div><div><span>◉　BTC / USD</span><b>94,280.50</b><em class="down">▼ -0.31%</em></div><div><span>◆　ETH / USD</span><b>3,426.20</b><em class="up">▲ +0.72%</em></div><div><span>◆　Gold</span><b>4,218.30</b><em class="up">▲ +0.18%</em></div></div>
-  </section>
+<section class="section network-section" id="network">
+ <div class="section-kicker reveal"><span>02 — THE NETWORK</span><span>EIGHT CONNECTED DOMAINS</span></div>
+ <div class="network-heading reveal"><h2>One foundation.<br><em>Eight dimensions.</em></h2><p>Distinct capabilities, designed to operate as one connected network — not isolated products.</p></div>
+ <div class="domain-grid">
+  <article class="domain-card reveal"><div class="domain-top"><span>01 / MARKETS</span><span>↗</span></div><div class="domain-icon">⌁</div><h3>5S Markets</h3><p>A unified environment for traditional and digital markets, market information, trading workflows and portfolio intelligence.</p><div class="domain-tags">MULTI-ASSET <i>·</i> MARKET ACCESS <i>·</i> TERMINAL</div></article>
+  <article class="domain-card reveal"><div class="domain-top"><span>02 / RESEARCH</span><span>↗</span></div><div class="domain-icon">⌇</div><h3>5S Quant & Research</h3><p>Quantitative research, strategy development, historical analysis, backtesting and risk intelligence.</p><div class="domain-tags">BACKTESTING <i>·</i> RESEARCH <i>·</i> RISK</div></article>
+  <article class="domain-card reveal"><div class="domain-top"><span>03 / LIQUIDITY</span><span>↗</span></div><div class="domain-icon">◈</div><h3>5S Liquidity</h3><p>Technology for liquidity connectivity, market-maker networks, market depth intelligence and execution workflows.</p><div class="domain-tags">CONNECTIVITY <i>·</i> DEPTH <i>·</i> EXECUTION</div></article>
+  <article class="domain-card reveal"><div class="domain-top"><span>04 / INSTITUTIONS</span><span>↗</span></div><div class="domain-icon">⬡</div><h3>5S Institutional</h3><p>Connected technology environments for brokers, financial institutions, custody partners and institutional operations.</p><div class="domain-tags">BROKERS <i>·</i> CUSTODY <i>·</i> WORKFLOWS</div></article>
+  <article class="domain-card reveal"><div class="domain-top"><span>05 / INTELLIGENCE</span><span>↗</span></div><div class="domain-icon">✳</div><h3>5S Intelligence</h3><p>AI-powered financial research, macro intelligence and cross-market analysis to help interpret complex information.</p><div class="domain-tags">AI RESEARCH <i>·</i> MACRO <i>·</i> ANALYSIS</div></article>
+  <article class="domain-card reveal"><div class="domain-top"><span>06 / DIGITAL INFRASTRUCTURE</span><span>↗</span></div><div class="domain-icon">⟡</div><h3>5S RWA & Digital</h3><p>Infrastructure exploration for tokenized real-world assets, digital asset connectivity, custody and settlement ecosystems.</p><div class="domain-tags">RWA <i>·</i> TOKENIZATION <i>·</i> SETTLEMENT</div></article>
+  <article class="domain-card reveal"><div class="domain-top"><span>07 / BUILDERS</span><span>↗</span></div><div class="domain-icon">⌘</div><h3>5S Developer Network</h3><p>APIs, SDKs and integration tools designed to help developers and institutions build on connected financial infrastructure.</p><div class="domain-tags">APIs <i>·</i> SDKs <i>·</i> INTEGRATIONS</div></article>
+  <article class="domain-card reveal"><div class="domain-top"><span>08 / AUTONOMY</span><span>↗</span></div><div class="domain-icon">⟁</div><h3>5S Autonomous Systems</h3><p>A longer-term direction for permissioned AI agents, monitoring, orchestration and automated financial workflows.</p><div class="domain-tags">AGENTS <i>·</i> AUTOMATION <i>·</i> CONTROLS</div></article>
+ </div>
 </section>
-<section class="macro-panel panel">
-  <div class="panel-head"><div><b>5S Macro Data Core</b><small class="macro-subtitle">PUBLIC INSTITUTIONAL DATA CONNECTORS</small></div><button id="refreshMacro" class="refresh-button">↻ Refresh data</button></div>
-  <div class="macro-summary"><span id="macroState" class="macro-state">CONNECTING TO SOURCES…</span><span id="macroUpdated">Awaiting first response</span></div>
-  <div class="macro-grid" id="macroGrid"><div class="macro-loading">Loading public macroeconomic observations…</div></div>
-  <div class="provider-list" id="providerList"></div>
-  <div class="macro-foot" id="macroFoot">Source timestamps and periods are shown per observation. Data is subject to publisher revisions.</div>
+<section class="architecture" id="architecture">
+ <div class="architecture-bg"></div><div class="section architecture-inner">
+  <div class="section-kicker reveal"><span>03 — THE FOUNDATION</span><span>SHARED BY DESIGN</span></div>
+  <div class="architecture-layout"><div class="reveal"><h2>Not eight separate stacks.<br><em>One connected architecture.</em></h2><p>Each 5S domain is intended to draw on shared infrastructure, allowing capabilities to interoperate as the network develops.</p></div>
+   <div class="stack reveal"><div class="stack-row"><span>APPLICATION LAYER</span><b>Markets · Quant · Liquidity · Institutional · AI · RWA · APIs · Autonomous</b></div><div class="stack-connector"></div><div class="stack-row highlighted"><span>SHARED INFRASTRUCTURE</span><b>Data Core <i>·</i> APIs & Connectivity <i>·</i> Identity & Security</b></div><div class="stack-connector"></div><div class="stack-row"><span>FOUNDATION LAYER</span><b>Data Sources · Instrument Registry · Risk & Controls · Event Systems</b></div></div>
+  </div>
+ </div>
 </section>
-<footer class="statusbar"><span id="clock">--:--:-- UTC</span><span>5S DATA CORE <i>·</i> MACRO SOURCES PLANNED <i>·</i> CONNECTIVITY IN DEVELOPMENT</span><span>POWERED BY <b>5S</b></span></footer>
+<section class="section roadmap" id="roadmap">
+ <div class="section-kicker reveal"><span>04 — BUILDING THE NETWORK</span><span>AN EVOLVING ROADMAP</span></div>
+ <div class="roadmap-head reveal"><h2>Ambition at scale.<br><em>Built in deliberate layers.</em></h2><p>We are developing the foundations first, then expanding into increasingly connected financial capabilities.</p></div>
+ <div class="roadmap-list">
+  <div class="roadmap-item reveal"><span class="phase">PHASE 01</span><div><h3>Establish the foundation</h3><p>Corporate foundations, product architecture, initial market interface and public-data infrastructure.</p></div><span class="phase-status">CURRENT FOCUS</span></div>
+  <div class="roadmap-item reveal"><span class="phase">PHASE 02</span><div><h3>Build useful financial products</h3><p>Market data workflows, charting, research tools, Quant capabilities and developer foundations.</p></div><span class="phase-status">PLANNED</span></div>
+  <div class="roadmap-item reveal"><span class="phase">PHASE 03</span><div><h3>Connect institutions and liquidity</h3><p>Progressive integrations with brokers, liquidity providers, custody and institutional technology partners.</p></div><span class="phase-status">PLANNED</span></div>
+  <div class="roadmap-item reveal"><span class="phase">PHASE 04</span><div><h3>Expand intelligence and autonomy</h3><p>Deeper AI research, tokenized-asset infrastructure and controlled autonomous financial workflows.</p></div><span class="phase-status">LONG-TERM</span></div>
+ </div>
+</section>
+<section class="closing" id="contact"><div class="closing-orb"></div><div class="closing-content reveal"><div class="eyebrow"><i></i> THE NEXT FINANCIAL SYSTEM IS CONNECTED</div><h2>Build beyond<br><em>the boundaries.</em></h2><p>We are building 5S for a world where financial systems work better together.</p><a class="button-primary" href="mailto:founder@5s.global?subject=Connecting%20with%205S">Connect with 5S <span>↗</span></a><small>For partnerships, institutional conversations and ecosystem enquiries.</small></div><div class="closing-mark">5S</div></section>
 </main>
-</div>
+<footer class="footer"><a class="footer-brand" href="#top">5S<span> / GLOBAL FINANCIAL INFRASTRUCTURE</span></a><span>BUILDING THE CONNECTED FINANCIAL NETWORK.</span><span>© 2026 5S</span></footer>
+<div class="disclaimer">5S is an early-stage financial technology venture. Descriptions of future products and capabilities represent development direction, not currently available or regulated financial services. No investment, brokerage, custody, exchange or execution services are offered through this website.</div>
 <script src="script.js"></script>
 </body></html>
