@@ -58,3 +58,28 @@ $("#aiForm").addEventListener("submit",e=>{
 });
 function updateClock(){const d=new Date();$("#clock").textContent=d.toISOString().slice(11,19)+" UTC";}
 updateClock();setInterval(updateClock,1000);
+
+const macroGrid=$("#macroGrid");
+const fmtValue=(n)=>n===null||n===undefined?"—":Number(n).toLocaleString("en-US",{maximumFractionDigits:3});
+async function loadMacro(){
+  const state=$("#macroState"),updated=$("#macroUpdated"),refresh=$("#refreshMacro");
+  state.textContent="FETCHING PUBLIC DATA…";state.classList.remove("ok");refresh.disabled=true;
+  macroGrid.innerHTML='<div class="macro-loading">Requesting observations from public data providers…</div>';
+  try{
+    const response=await fetch("/api/macro",{headers:{"Accept":"application/json"}});
+    if(!response.ok)throw new Error("Data API returned HTTP "+response.status);
+    const payload=await response.json();
+    if(!payload.ok)throw new Error("No macro observations were returned");
+    macroGrid.innerHTML=payload.data.map(item=>`<article class="macro-card"><small>${item.label}</small><b>${fmtValue(item.value)} ${item.unit||""}</b><em>${item.period||"Period unavailable"}</em><span>${item.source} · ${item.country||"Reference series"}</span></article>`).join("");
+    $("#providerList").innerHTML=payload.providers.map(p=>`<span class="provider-chip ${p.status}"><i></i>${p.name}: ${p.status.replaceAll("_"," ")}</span>`).join("");
+    state.textContent="DATA RESPONSE RECEIVED";state.classList.add("ok");
+    updated.textContent="Updated "+new Date(payload.generated_at).toLocaleString();
+    $("#macroFoot").textContent=payload.disclaimer+(payload.errors.length?" · Issues: "+payload.errors.map(e=>e.provider).join(", "):"");
+  }catch(error){
+    state.textContent="DATA CONNECTION ERROR";updated.textContent=error.message;
+    macroGrid.innerHTML='<div class="macro-loading">Unable to retrieve macro data. Check the deployment and try again.</div>';
+    $("#providerList").innerHTML="";
+  }finally{refresh.disabled=false;}
+}
+$("#refreshMacro").addEventListener("click",loadMacro);
+loadMacro();
